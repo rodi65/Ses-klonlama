@@ -1,0 +1,6 @@
+{
+  "name": "Voice Cloner & Speech Synthesizer",
+  "description": "Analyze voice recordings to create custom voice profiles, simulate voice cloning, and synthesize high-quality speech using Gemini TTS.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
